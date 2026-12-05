@@ -1,7 +1,5 @@
 # Product Management App
-
-A React web app for managing a product catalogue. After logging in, users can view, search, add, edit and delete products.
-Product data is loaded from the [DummyJSON](https://dummyjson.com/) API.
+Product management app built with React: mock login with protected routes, plus view, search, add, edit and delete products. Uses the DummyJSON API.
 ## Features
 - Login page with loading and error messages (mock authentication)
 - Logout, and protected routes that send logged-out users back to the login page
